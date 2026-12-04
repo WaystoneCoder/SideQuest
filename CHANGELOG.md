@@ -1,5 +1,22 @@
 # Changelog
 
+## 2.2
+
+### Call
+- Eigener, auffälliger Call-Button auf dem Startscreen (ersetzt „Falscher Call?“) und im Dashboard.
+- Ablauf: Wer callt? → Wen? → Die beschuldigte Person gibt ihren Code ein und entscheidet allein am Tablet: „Getroffen“ bei der passenden Mission oder „Nein, falscher Call“.
+- Treffer bucht Abzug und Prämie, ein Fehlgriff führt den Caller zur Strafaufgabe (oder 2 Punkte).
+- „Ich wurde gecallt“ im Missionsdetail bleibt als zweiter Weg.
+
+### Dauerquests
+- 20 verschiedene Dauerquests statt einer. Jeder Spieler bekommt eine eigene; jede ist nur einmal im Spiel. Erst ab dem 21. Spieler wird eine doppelt vergeben.
+- Die Dauerquest erscheint in der Endabrechnung unter „Missionen ansehen“.
+- Award heißt jetzt „Dauerbrenner“.
+
+### Weniger doppelte Missionen
+- Missionen, die schon jemand genommen hat, kommen erst wieder in ein Pack, wenn alle anderen aufgebraucht sind.
+- Nur angebotene, nicht gewählte Missionen dürfen später bei anderen wieder auftauchen.
+
 ## 2.1
 
 ### Pack-Opening
