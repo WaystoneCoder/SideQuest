@@ -7,6 +7,18 @@
 - 16 neue Strafaufgaben für falsche Calls.
 - Keine Mission ist mehr standardmäßig deaktiviert; abschalten weiterhin unter Admin → Missionen verwalten.
 
+### Mechanik
+- Spieler-Code: Jeder Spieler vergibt beim ersten Login einen vierstelligen Code und wählt eine Pixel-Figur. Zurücksetzen unter Admin → Spieler & Punkte.
+- Call-Prämie: Wer richtig callt, bekommt die Hälfte der Missionspunkte (aufgerundet). Beim Call wird abgefragt, wer erwischt hat.
+- Falscher Call: Strafaufgabe oder 2 Punkte Abzug.
+- Got-you-Screen nach erfüllten Missionen mit Zielperson, zum Vorzeigen.
+- Anonymer Ticker auf dem Startscreen.
+- Finale: Missionen und Boni zählen doppelt; Strafen bleiben einfach.
+- Dauerquest: immer verfügbar, 1 Punkt pro Person, nicht callbar.
+- Mindestens-Timer für Missionen, die eine Mindestdauer verlangen (`timerMode: "hold"`).
+- Awards vor dem finalen Ranking (Top-Agent, Adlerauge, Geist, Pechvogel, Fehlalarm, High Roller, Händesammler).
+- Undo eines Calls nimmt auch die Prämie zurück; Dauerquest-Treffer und Freikauf sind einzeln rückgängig zu machen.
+
 ### Fehlerkorrekturen
 - Admin-Login zeigt die Standard-PIN nur noch, solange sie nicht geändert wurde.
 - Schwierigkeit wird als „Leicht/Mittel/Schwer/Sehr schwer“ angezeigt statt als interner Schlüssel.
