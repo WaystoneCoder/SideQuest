@@ -1,4 +1,4 @@
-# Side Quest 2.2
+# Side Quest 2.3
 
 Geheime Missionen für Partys. Bloß nicht auffliegen.
 

@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.3
+
+- Update-Fix: Neue Versionen kommen jetzt zuverlässig auf Tablet und im Browser an. Die App-Seite wird bei Internet immer frisch geladen (offline weiter aus dem Cache), der Cache umgeht den HTTP-Cache, und die offene App lädt sich nach einem Update einmal selbst neu.
+- Kleine Versionsanzeige „v2.3“ unten auf dem Startscreen.
+
 ## 2.2
 
 ### Call
