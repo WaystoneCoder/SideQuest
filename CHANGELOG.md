@@ -1,5 +1,19 @@
 # Changelog
 
+## 2.1
+
+### Pack-Opening
+- Neue Missionen kommen als Pack: antippen, das Pack wackelt, reißt auf und teilt drei verdeckte Karten aus.
+- Karten werden einzeln durch Antippen aufgedeckt, oder der Reihe nach über „Alle aufdecken“ (das Seltenste zuletzt).
+- Effekte je Seltenheit: Gewöhnlich dreht sich um, Selten bekommt eine Aura und Funken, Episch dazu Screen-Shake, Legendär eine lange Spannungsphase, goldenen Blitz, Strahlen, Partikel, Banner und Fanfare.
+- Legendäre Karten glänzen dauerhaft, epische pulsieren – auch auf dem Dashboard.
+- Das Pack deutet an, was drin ist: Bei Episch oder Legendär funkelt es.
+- Ein gezogenes Pack bleibt liegen, bis daraus Missionen genommen wurden. „Zurück“ würfelt nicht mehr neu. Karten, die inzwischen nicht mehr spielbar sind, fallen heraus.
+
+### Fehlerkorrekturen
+- Bei nur einem freien Missionsplatz ließ sich die vorausgewählte Karte nicht wechseln.
+- Auf dem Handy bekam der Missionstext in der Auswahl zu wenig Breite.
+
 ## 2.0
 
 ### Aufgaben

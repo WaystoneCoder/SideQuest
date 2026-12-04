@@ -1,3 +1,12 @@
+# Side Quest – Test Report 2.1 (Pack-Opening)
+
+Headless-Chrome gegen die echte `index.html`, in 820×1180 und 390×844: 16 Prüfungen, alle bestanden.
+Pack-Screen, gleiches Pack nach „Zurück“, verdeckte Karten ohne sichtbaren Text, Aufdecken einzeln und über „Alle aufdecken“, Aufdeck-Stand übersteht einen Neustart, Auswahl erscheint erst nach den Effekten, Auswahlwechsel bei einem freien Platz, Pack wird nach dem Nehmen verbraucht, ungültig gewordene Karten fallen heraus. Die 55 Prüfungen von 2.0 laufen weiter durch.
+
+Nicht geprüft: Ton, Vibration und Flüssigkeit der Animationen auf einem echten Tablet.
+
+---
+
 # Side Quest – Test Report 2.0
 
 Geprüft in Headless-Chrome (Playwright) gegen die echte `index.html`.
