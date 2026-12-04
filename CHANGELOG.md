@@ -19,6 +19,16 @@
 - Awards vor dem finalen Ranking (Top-Agent, Adlerauge, Geist, Pechvogel, Fehlalarm, High Roller, Händesammler).
 - Undo eines Calls nimmt auch die Prämie zurück; Dauerquest-Treffer und Freikauf sind einzeln rückgängig zu machen.
 
+### Look & Feel
+- Pixel-Fonts: Press Start 2P für Überschriften, Buttons und Zahlen, VT323 für Fließtext. Beide liegen unverändert unter `fonts/` (SIL Open Font License) und werden offline gecacht.
+- Arcade-Startscreen mit Sternen, „Press Start“, Laufband-Ticker und dezenten Scanlines.
+- Pixel-Icons statt Unicode-Zeichen und Emojis.
+- Seltenheitsstufen (Gewöhnlich, Selten, Episch, Legendär) als Farbcode an den Missionskarten.
+- Animationen in Stufen: Screenwechsel, Karten-Flip beim Ziehen, Münzen und hochzählender Score bei Erfolg, Screen-Shake bei „Erwischt“, Ranking von hinten mit Podium.
+- Sound per WebAudio (keine Dateien), abschaltbar auf dem Startscreen.
+- Timer und Finale-Uhr aktualisieren nur noch die Anzeige statt den ganzen Screen neu aufzubauen.
+- `prefers-reduced-motion` schaltet die Animationen ab.
+
 ### Fehlerkorrekturen
 - Admin-Login zeigt die Standard-PIN nur noch, solange sie nicht geändert wurde.
 - Schwierigkeit wird als „Leicht/Mittel/Schwer/Sehr schwer“ angezeigt statt als interner Schlüssel.
