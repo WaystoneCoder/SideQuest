@@ -1,15 +1,16 @@
-# Side Quest 2.0
+# Side Quest 2.1
 
 Geheime Missionen für Partys. Bloß nicht auffliegen.
 
 Eine einzige `index.html` ohne Backend und ohne externe Abhängigkeiten, als PWA auf einem gemeinsamen Tablet gedacht. Der Spielstand liegt lokal im Browser und lässt sich als JSON-Backup exportieren.
 
-## Was 2.0 bringt
+## Was 2.x bringt
 - 112 neue Missionen und 16 neue Strafaufgaben
 - Spieler-Code und Pixel-Figur pro Spieler
 - Prämie für richtige Calls, Strafaufgabe oder Punktabzug für falsche
 - Dauerquest, Finale mit doppelten Punkten, Awards vor dem Ranking
 - Pixel-Fonts, Arcade-Startscreen, Animationen und Sound
+- Pack-Opening beim Ziehen neuer Missionen, mit Effekten je Seltenheit (2.1)
 
 Details stehen im `CHANGELOG.md`.
 
