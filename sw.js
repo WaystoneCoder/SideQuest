@@ -1,4 +1,4 @@
-const CACHE = 'side-quest-2.1';
+const CACHE = 'side-quest-2.2';
 const ASSETS = [
   './',
   './index.html',
