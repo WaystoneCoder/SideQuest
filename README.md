@@ -1,4 +1,4 @@
-# Side Quest 2.1
+# Side Quest 2.2
 
 Geheime Missionen für Partys. Bloß nicht auffliegen.
 
@@ -20,9 +20,10 @@ Details stehen im `CHANGELOG.md`.
 - Ein falscher Call kostet eine Strafaufgabe oder 2 Punkte.
 - Verwerfen und offene Missionen am Spielende kosten die Hälfte der Punkte, aufgerundet.
 - Im 30-Minuten-Finale zählen Missionen und Boni doppelt.
-- Die Dauerquest bringt 1 Punkt pro Person und kann nicht gecallt werden.
+- Jeder hat eine eigene Dauerquest. Sie bringt 1 Punkt pro Person und kann nicht gecallt werden.
+- Callen: am Tablet auf CALL drücken, dann entscheidet die beschuldigte Person mit ihrem Code.
 
-Die Werte stehen als Konstanten oben im Skript: `CALL_REWARD_SHARE`, `FALSE_CALL_COST`, `FINALE_MULTIPLIER`, `QUEST_POINTS`, `QUEST_TEXT`.
+Die Werte stehen als Konstanten oben im Skript: `CALL_REWARD_SHARE`, `FALSE_CALL_COST`, `FINALE_MULTIPLIER`, `QUEST_POINTS`. Die Dauerquests stehen in `const QUESTS=[…]`.
 
 ## Missionen anpassen
 Die Missionen stehen in `const templates=[…]` in der `index.html`. Felder: `id`, `category`, `difficulty` (`easy`, `medium`, `hard`, `very_hard`), `points`, `requiresTarget`, `requiresAnswer`, `textTemplate` (mit `{TARGET}`), `bonusText`, `bonusPoints`, optional `timerMinutes` und `timerMode` (`within` = innerhalb der Zeit, `hold` = mindestens so lange).

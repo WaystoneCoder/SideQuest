@@ -1,3 +1,15 @@
+# Side Quest – Test Report 2.2 (Call, Dauerquests, Dopplungen)
+
+Headless-Chrome gegen die echte `index.html`.
+
+- **Call-Ablauf, 17 Prüfungen in Tablet- und Handygröße:** Treffer mit Punkteübertrag, falscher Code, Fehlgriff mit Strafaufgabe, Start aus dem Dashboard, beschuldigte Person ohne Code, ohne aktive Mission, Abbrechen, normaler Login unberührt.
+- **Dauerquests und Dopplungen, 10 Prüfungen:** 20 Spieler bekommen 20 verschiedene Dauerquests, Zuteilung bleibt stabil, ab dem 21. Spieler höchstens doppelt; in 40 Packs keine einzige bereits genommene Mission, solange ungenutzte übrig sind; bei aufgebrauchtem Pool wird weiter ausgeteilt.
+- Die 71 Prüfungen aus 2.0 und 2.1 laufen weiter durch.
+
+Nicht geprüft: echtes Tablet, Ton, ein ganzer Abend.
+
+---
+
 # Side Quest – Test Report 2.1 (Pack-Opening)
 
 Headless-Chrome gegen die echte `index.html`, in 820×1180 und 390×844: 16 Prüfungen, alle bestanden.
