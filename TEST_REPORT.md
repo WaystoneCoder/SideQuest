@@ -1,3 +1,29 @@
+# Side Quest – Test Report 2.0
+
+Geprüft in Headless-Chrome (Playwright) gegen die echte `index.html`.
+
+## Kompletter Spielablauf: 44 Prüfungen, alle bestanden
+Gäste anlegen (inklusive Name mit Apostroph), Intro, Spieler-Code setzen, Figur wählen, falscher und richtiger Code, Mission mit Zielperson samt Got-you-Screen, Mindestens-Timer (nicht gestartet, läuft noch, geschafft), Zeitlimit-Timer, Dauerquest (Punkt, jede Person nur einmal), Call mit Prämie, falscher Call mit Freikauf, Ticker, Finale mit doppelten Punkten, Undo eines Calls samt Prämie, Code-Reset im Admin, Spielende, Abrechnung, Awards, Ranking.
+
+## Weitere Prüfungen: 11, alle bestanden
+Ton an/aus bleibt gespeichert, echtes Ziehen von drei Missionen, kein Spieler ist sein eigenes Ziel, Verwerfen kostet die Hälfte, Call durch Nichtspieler ohne Prämie, Pre-Party-Check, Backup-Export.
+
+## Offline
+Über einen lokalen HTTP-Server: Service Worker cacht `index.html`, Manifest, Icons und beide Schriftdateien. Nach dem Trennen der Verbindung lädt die App samt Pixel-Fonts.
+
+## Sichtprüfung
+Screenshots in 820×1180 (Tablet) und 390×844 (Handy) für Start, Auswahl, Dashboard, Ziehen, Missionsdetail, Erfolg, Abrechnung, Awards und Ranking. Kein horizontaler Überlauf.
+
+## Nicht geprüft
+- Installation als PWA und Offline-Start auf einem echten Tablet
+- Ton und Vibration auf einem echten Gerät
+- Touch-Bedienung und Auto-Logout im echten Betrieb
+- Ein ganzer Abend mit vielen Spielern; die Punktwerte der neuen Missionen sind geschätzt
+
+Die Pflicht-Abnahme auf dem Zieltablet aus `README_PARTY_RELEASE.md` gilt deshalb weiter.
+
+---
+
 # Side Quest – Test Report 1.0
 
 ## Automatisierte / technische Prüfungen

@@ -1,10 +1,12 @@
-const CACHE = 'side-quest-party-1.1';
+const CACHE = 'side-quest-2.0';
 const ASSETS = [
   './',
   './index.html',
   './manifest.webmanifest',
   './icons/icon-192.png',
-  './icons/icon-512.png'
+  './icons/icon-512.png',
+  './fonts/PressStart2P-Regular.ttf',
+  './fonts/VT323-Regular.ttf'
 ];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)).then(() => self.skipWaiting()));

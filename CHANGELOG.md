@@ -1,5 +1,40 @@
 # Changelog
 
+## 2.0
+
+### Aufgaben
+- Missionsliste komplett ersetzt: 112 neue Missionen (Sag's, Mach's, Falle, Intel, Gruppe, Langzeit, Starter) statt 104 alter.
+- 16 neue Strafaufgaben für falsche Calls.
+- Keine Mission ist mehr standardmäßig deaktiviert; abschalten weiterhin unter Admin → Missionen verwalten.
+
+### Mechanik
+- Spieler-Code: Jeder Spieler vergibt beim ersten Login einen vierstelligen Code und wählt eine Pixel-Figur. Zurücksetzen unter Admin → Spieler & Punkte.
+- Call-Prämie: Wer richtig callt, bekommt die Hälfte der Missionspunkte (aufgerundet). Beim Call wird abgefragt, wer erwischt hat.
+- Falscher Call: Strafaufgabe oder 2 Punkte Abzug.
+- Got-you-Screen nach erfüllten Missionen mit Zielperson, zum Vorzeigen.
+- Anonymer Ticker auf dem Startscreen.
+- Finale: Missionen und Boni zählen doppelt; Strafen bleiben einfach.
+- Dauerquest: immer verfügbar, 1 Punkt pro Person, nicht callbar.
+- Mindestens-Timer für Missionen, die eine Mindestdauer verlangen (`timerMode: "hold"`).
+- Awards vor dem finalen Ranking (Top-Agent, Adlerauge, Geist, Pechvogel, Fehlalarm, High Roller, Händesammler).
+- Undo eines Calls nimmt auch die Prämie zurück; Dauerquest-Treffer und Freikauf sind einzeln rückgängig zu machen.
+
+### Look & Feel
+- Pixel-Fonts: Press Start 2P für Überschriften, Buttons und Zahlen, VT323 für Fließtext. Beide liegen unverändert unter `fonts/` (SIL Open Font License) und werden offline gecacht.
+- Arcade-Startscreen mit Sternen, „Press Start“, Laufband-Ticker und dezenten Scanlines.
+- Pixel-Icons statt Unicode-Zeichen und Emojis.
+- Seltenheitsstufen (Gewöhnlich, Selten, Episch, Legendär) als Farbcode an den Missionskarten.
+- Animationen in Stufen: Screenwechsel, Karten-Flip beim Ziehen, Münzen und hochzählender Score bei Erfolg, Screen-Shake bei „Erwischt“, Ranking von hinten mit Podium.
+- Sound per WebAudio (keine Dateien), abschaltbar auf dem Startscreen.
+- Timer und Finale-Uhr aktualisieren nur noch die Anzeige statt den ganzen Screen neu aufzubauen.
+- `prefers-reduced-motion` schaltet die Animationen ab.
+
+### Fehlerkorrekturen
+- Admin-Login zeigt die Standard-PIN nur noch, solange sie nicht geändert wurde.
+- Schwierigkeit wird als „Leicht/Mittel/Schwer/Sehr schwer“ angezeigt statt als interner Schlüssel.
+- Namen mit Apostroph (z. B. D'Angelo) funktionieren in Spielerauswahl und Adminbereich.
+- Neuer Cache-Name im Service Worker, damit installierte Geräte das Update laden.
+
 ## 1.1
 - Fix: Antwortfelder wurden durch den Auto-Logout-Aktivitätslistener bei Touch/Tastatur-Eingaben neu gerendert.
 - Fix: virtuelle Tastatureingaben zählen nun als Aktivität, ohne den Screen zu ersetzen.
