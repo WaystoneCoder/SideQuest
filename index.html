@@ -600,6 +600,7 @@ function joinSelf(){
   if(!selfJoinOn())return fail('Die Anmeldung ist gerade geschlossen.');
   if(!name)return fail('Bitte gib deinen Namen ein.');
   if(name.length>14)return fail('Maximal 14 Zeichen.');
+  if(/[<>]/.test(name)||name in {})return fail('Dieser Name geht leider nicht. Nimm einen anderen.');
   const low=name.toLowerCase();
   if(state.guestList.some(g=>g.name.toLowerCase()===low)||Object.keys(state.players).some(n=>n.toLowerCase()===low))return fail('Den Namen gibt es schon. Such dich in der Liste oder nimm einen anderen.');
   state.guestList.push({name,enabled:true,selfJoined:true});
@@ -871,7 +872,7 @@ function prepareDraw(){
     if(!opts.length){drawOptions=[];selectedDrawIds=[];go('draw');return}
     p=state.pendingDraws[currentPlayer]={options:opts,opened:false,revealed:[]};save()
   }
-  drawOptions=p.options;selectedDrawIds=[drawOptions[0].optionId];packBusy=false;revealBusy.clear();fxUntil=0;
+  drawOptions=p.options;selectedDrawIds=[drawOptions[0].optionId];packBusy=false;fxUntil=0;
   go(p.opened?'draw':'pack');if(p.opened)scheduleAutoReveal()
 }
 function flashFx(cls){const f=document.createElement('div');f.className=cls;document.getElementById('app').appendChild(f);setTimeout(()=>f.remove(),800)}
@@ -917,11 +918,15 @@ function drawCardTap(id){
   if(allRevealed()&&!revealBusy.size)toggleDraw(id)
 }
 function revealCard(id){
-  const o=drawOptions.find(x=>x.optionId===id),slot=document.querySelector(`.draw-slot[data-option="${id}"]`),p=myPack();
+  const o=drawOptions.find(x=>x.optionId===id),find=()=>document.querySelector(`.draw-slot[data-option="${id}"]`),p=myPack();
+  let slot=find();
   if(!o||!slot||!p||isRevealed(id)||revealBusy.has(id))return;
-  const cfg=REVEAL[o.difficulty]||REVEAL.easy,legend=o.difficulty==='very_hard',main=slot.closest('main'),quick=reducedMotion();
+  const cfg=REVEAL[o.difficulty]||REVEAL.easy,legend=o.difficulty==='very_hard',quick=reducedMotion();
+  let main=slot.closest('main');
   const show=()=>{
     revealBusy.delete(id);
+    // Wurde der Screen inzwischen neu aufgebaut (kurz raus und wieder rein), die neue Karte nehmen
+    if(!slot.isConnected&&screen==='draw'&&myPack()===p){const s2=find();if(s2){slot=s2;main=slot.closest('main')}}
     if(!p.revealed.includes(id))p.revealed.push(id);
     save();
     if(screen!=='draw'||!slot.isConnected)return;
