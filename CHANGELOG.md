@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.4
+
+- Selbst-Anmeldung: Auf der Spielerauswahl gibt es „Neu dabei? Selbst eintragen“. Name eingeben, dann Kennenlernen, Code und Figur wie gewohnt. Doppelte Namen werden abgelehnt. Der Gastgeber kann die Funktion in den Admin-Einstellungen abschalten.
+- Pack-Opening: Nach dem Aufreißen decken sich die Karten von selbst nacheinander auf, das Seltenste zuletzt. Antippen deckt weiterhin sofort auf.
+- Einlösen: Der Erfolgs-Screen reagiert auf die Seltenheit. Gewöhnlich bleibt schlicht, Selten bringt blaue Münzen und Funken, Episch Blitz und Wackeln, Legendär Strahlen, Goldregen, Banner und Fanfare. Die Punkte zählen hoch.
+- Aus der Prüfung: Wer beim Aufdecken kurz zurück und wieder ins Pack geht, sieht keine hängende verdeckte Karte mehr. Die Selbst-Anmeldung lehnt Namen mit < oder > und interne Schlüsselwörter ab.
+
 ## 2.3
 
 - Update-Fix: Neue Versionen kommen jetzt zuverlässig auf Tablet und im Browser an. Die App-Seite wird bei Internet immer frisch geladen (offline weiter aus dem Cache), der Cache umgeht den HTTP-Cache, und die offene App lädt sich nach einem Update einmal selbst neu.
